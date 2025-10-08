@@ -6,6 +6,74 @@
     <title>Project Portfolio w/ API</title>
 </head>
 <body>
-    
+    <header>
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#home">Home</a></li>
+                <li class="nav-item"><a href="#about">About Us</a></li>
+                <li class="nav-item"><a href="#project">Project</a></li>
+                <li class="nav-item"><a href="#contact">Contact</a></li>
+            </ul>   
+        </nav>
+    </header>
+    <main>
+        <section class="section" id="home">
+            <div class="container">
+                <div class="home-content">
+                    <h1>Group 7 - Currency Changer App</h1>
+                    <p>Our project is designed to make currency conversion simple and efficient. With an intuitive interface, you can quickly calculate and compare exchange rates.</p>
+                    <a href="#project" class="btn">See Our Project</a>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <h2>About Us</h2>
+                <p>We are a team of dedicated developers passionate about creating user-friendly applications. Our goal is to provide tools that enhance everyday tasks.</p>
+                <div class="team">
+                    <div class="team-member">
+                        <h3>Ivan T. Arrubio</h3>
+                        <p>Role: Frontend Developer</p>
+                    </div>
+                    <div class="team-member">
+                        <h3>Chique B. Cruiz</h3>
+                        <p>Role: Backend Developer</p>
+                    </div>
+                    <div class="team-member">
+                        <h3>Bryan Jay Oja</h3>
+                        <p>Role: UI/UX Designer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Currency changer API -->
+        <section class="project"></section>
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <h2>Contact Us</h2>
+                <p>If you have any questions or would like to learn more about our project, feel free to reach out!</p>
+                <form>  
+                    <label for="name">Name:</label>  
+                    <input type="text" id="name" name="name" required>  
+                    
+                    <label for="email">Email:</label>  
+                    <input type="email" id="email" name="email" required>  
+                    
+                    <label for="message">Message:</label>  
+                    <textarea id="message" name="message" required></textarea>  
+                    
+                    <button type="submit">Submit</button>  
+                </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>© 2025 Group 9 - Currency Changer App. All rights reserved.</p>
+        </div>
+    </footer>
 </body>
 </html>
